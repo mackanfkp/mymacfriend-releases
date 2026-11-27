@@ -88,11 +88,11 @@ This repository holds the release builds only. The app's website is [mymacfriend
 ### From Terminal
 
 1. Download **[MyMacFriend.zip](https://github.com/mackanfkp/mymacfriend-releases/releases/latest/download/MyMacFriend.zip)** and open it in Downloads.
-   It unpacks to a folder named after the version, such as `MyMacFriend-0.1.58`.
+   It unpacks to a folder named after the version, `MyMacFriend-<version>`, such as `MyMacFriend-1.2.3`.
 2. Run its installer, with the version you downloaded (or drag `install.sh` into Terminal):
 
    ```sh
-   bash ~/Downloads/MyMacFriend-0.1.58/install.sh
+   bash ~/Downloads/MyMacFriend-<version>/install.sh
    ```
 
 macOS asks once before the first launch, just as with the disk image.
@@ -142,3 +142,7 @@ detail and acting for you; the free parts stay free. See [mymacfriend.com/pro](h
 
 Read the [guide](https://mymacfriend.com/guide/) or write to **hello@mymacfriend.com**. Privacy requests:
 **privacy@mymacfriend.com**.
+
+---
+
+<p align="center">Made by <b>Ashokbay IT</b> in Sweden · © 2026</p>
